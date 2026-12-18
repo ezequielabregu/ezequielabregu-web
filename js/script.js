@@ -224,10 +224,12 @@ function loadTranslations(lang, parent = document) {
     .then(translations => {
       parent.querySelectorAll('[data-translate]').forEach(element => {
         const keys = element.dataset.translate.split(':');
-        let text = translations;
-        keys.forEach(key => {
-          text = text[key];
-        });
+        let text = keys.reduce((node, key) => (node == null ? undefined : node[key]), translations);
+        // If the key is missing in this language, keep the original HTML instead of breaking the rest
+        if (typeof text !== 'string') {
+          console.warn(`Missing translation "${element.dataset.translate}" in ${lang}.json`);
+          return;
+        }
         // Replace \n with <br>
         text = text.replace(/\n/g, '<br>');
         element.innerHTML = text;
