@@ -1,62 +1,73 @@
-# Ezequiel Abregu Website 2024
+# ezequielabregu.net
 
-This repository contains the source code for the Ezequiel Abregu's website 2024.
+Source code of [ezequielabregu.net](https://ezequielabregu.net), the website of Ezequiel Abregú: sound art, music, research and code.
 
-## Installation
+A fully static site (HTML, CSS and plain JavaScript, no dependencies or build step), available in English, Spanish and German, and designed to be accessible (WCAG 2.2 AA). It is published with GitHub Pages from the `main` branch.
 
-Follow these steps to get the website running on your local machine:
+## Run it locally
 
-1. Clone the repository to your local machine using Git:
-
-    ```bash
-    git clone https://github.com/username/repository.git
-    ```
-
-    Replace `username` and `repository` with your GitHub username and the name of this repository.
-
-2. Navigate to the project directory:
-
-    ```bash
-    cd repository
-    ```
-
-    Replace `repository` with the name of this repository.
-
-3. Open `index.html` in your web browser to view the website.
-
-## How to pre render audio peaks
-
-You can use the [audiowaveform](https://github.com/bbc/audiowaveform) app. 
-For example, let's generate peaks for a MP3 file called 'long_clip.mp3'.
-
-Generate JSON-formatted peaks data from the file long_clip.mp3:
+The site loads its header, footer and translations with `fetch` and uses root-relative paths, so it must be served over HTTP from the repository root (opening the files with `file://` does not work):
 
 ```bash
-audiowaveform -i long_clip.mp3 -o long_clip.json --pixels-per-second 20 --bits 8
+git clone https://github.com/ezequielabregu/ezequielabregu-web.git
+cd ezequielabregu-web
+python3 -m http.server 8000
 ```
 
-To generate waveforms for each audio channel separately, add the '--split-channels' flag long_clip.mp3:
+Then open <http://localhost:8000>.
+
+## Structure
+
+| Path | Contents |
+| --- | --- |
+| `index.html` | Home page |
+| `content/` | Info, Works, Audio, Text and Links pages |
+| `content/works/` | One page per work; `_plantilla.html` is the template for new ones |
+| `components/` | Shared header and footer, injected by `js/site.js` |
+| `css/site.css` | All styles |
+| `js/site.js` | Translations, language menu, mobile menu, audio players |
+| `lang/{en,es,de}.json` | Translations (`data-translate="group:key"`) |
+| `img/` | Original images (never modified) |
+| `img/opt/` | Optimized copies served on the site, plus `manifest.json` |
+| `audio/` | MP3 files and precomputed waveform peaks |
+| `documents/` | PDFs of publications |
+| `tools/optimize-images.py` | Generates `img/opt/` |
+
+## Images
+
+Every image is served from `img/opt/` as responsive WebP (with a JPEG fallback), generated from the originals at high quality: WebP q92, up to 2560 px wide, converted to sRGB. Work thumbnails are square crops.
+
+Requires macOS `sips` and `cwebp` (`brew install webp`):
 
 ```bash
-audiowaveform -i long_clip.mp3 -o long_clip.json --pixels-per-second 20 --bits 8 --split-channels
+python3 tools/optimize-images.py                                        # regenerate everything
+python3 tools/optimize-images.py --add my-image img/portfolio/my-image.jpg   # add a new image
+python3 tools/optimize-images.py --add thumb-my-work img/gallery/my-work.jpg # add a works thumbnail
 ```
 
-## Contributing
+The script prints the `srcset`, `src`, `width` and `height` to paste into the HTML.
 
-If you want to contribute to this project, please create a new branch, make your changes, and submit a pull request. All contributions are welcome!
+## Audio waveforms
 
-## To Do
+The audio players draw precomputed peaks, generated with [audiowaveform](https://github.com/bbc/audiowaveform):
 
-- [x] Add Multilanguage (EN, ES, DE). Use Json method.
-- [x] Add CAVE AQUAM and Bow of secrets to audio.html
-- [ ] Add Sound Performance article to text.html
-- [ ] Button Theme Switch (ligth and dark)
-- [ ] Quit marked.js  
+```bash
+audiowaveform -i track.mp3 -o track.json --pixels-per-second 20 --bits 8
+```
+
+Add `--split-channels` to get one waveform per channel.
+
+## Adding a work
+
+1. Copy `content/works/_plantilla.html` to `content/works/<id>.html` and follow the notes inside it.
+2. Put the originals in `img/portfolio/` and generate the copies with `tools/optimize-images.py --add`.
+3. Add the texts to the three files in `lang/`.
+4. Add a card at the top of `content/portfolio.html` and update the previous/next links of the neighbouring works.
+
+## To do
+
+- [ ] Add the Sound Performance article to `text.html`
 
 ## License
 
-This project is licensed under the terms of the [LICENSE](LICENSE) file.
-
-## Template
-
-[Echoes](https://www.free-css.com/free-css-templates/page232/echoes)
+This project is licensed under the terms of the [LICENSE](LICENSE) file (Apache 2.0).

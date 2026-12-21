@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Title of the work · Ezequiel Abregú</title>
+  <meta name="description" content="Short description of the work.">
+  <link rel="canonical" href="https://ezequielabregu.net/content/works/ID.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Title of the work · Ezequiel Abregú">
+  <meta property="og:description" content="Short description of the work.">
+  <script>try{var l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('selectedLanguage');if(l==='es'||l==='de'){document.documentElement.lang=l;document.documentElement.classList.add('lang-pending')}}catch(e){}</script>
+  <link rel="preload" href="/fonts/manrope-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/site.css">
+  <link rel="icon" href="/img/favicon.ico">
+  <script src="/js/site.js" defer></script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-VSSEJGH9ES"></script>
+  <script src="/js/google-analitycs.js"></script>
+</head>
+<body data-section="works">
+  <a class="skip-link" href="#main" data-translate="nav:skip">Skip to content</a>
+  <header id="site-header" class="site-header"><div class="site-header__inner wrap"><a class="site-name" href="/">Ezequiel Abregú</a></div></header>
+
+  <!--
+    TEMPLATE FOR A NEW WORK
+    1. Copy this file to content/works/<id>.html (id in lowercase-with-dashes).
+    2. Add the texts to lang/en.json, lang/es.json and lang/de.json under "works": { "<key>": { "title", "text-1", ... } }.
+       The English text is also written here, so the page reads fine before translations load.
+    3. Optimized images: put the original in img/portfolio/ and generate
+       img/opt/<name>-800.webp, -1400.webp, -2000.webp, -2560.webp (only the widths smaller than the
+       original, plus the original width up to 2560) and <name>-800.jpg. WebP at quality 92 with
+       -sharp_yuv, JPEG at quality 90, converted to sRGB first (see CLAUDE.md).
+    4. Add a card in content/portfolio.html and update the previous/next links of the neighbouring works.
+  -->
+  <main id="main" class="page work">
+    <header class="work__header wrap">
+      <p class="meta"><a href="/content/portfolio.html" data-translate="nav:works">Works</a></p>
+      <h1 data-translate="works:KEY:title">Title of the work</h1>
+      <p class="meta work__meta"><span>2026</span> · <span data-translate="works-ui:cat-performance">Performance</span></p>
+    </header>
+
+    <figure class="work__hero wrap"><picture><source type="image/webp" srcset="/img/opt/NAME-800.webp 800w, /img/opt/NAME-1400.webp 1400w, /img/opt/NAME-2000.webp 2000w, /img/opt/NAME-2560.webp 2560w" sizes="(min-width: 82.5em) 1224px, 92vw"><img src="/img/opt/NAME-800.jpg" width="2560" height="1707" fetchpriority="high" alt="Title of the work (1)" data-translate-alt="works:KEY:title" data-alt-index="1"></picture></figure>
+
+    <div class="work__body wrap">
+      <p class="work__text" data-translate="works:KEY:text-1">First paragraph in English.</p>
+
+      <figure class="work__media"><picture><source type="image/webp" srcset="/img/opt/NAME2-800.webp 800w, /img/opt/NAME2-1400.webp 1400w" sizes="(min-width: 82.5em) 1224px, 92vw"><img src="/img/opt/NAME2-800.jpg" width="1400" height="933" loading="lazy" decoding="async" alt="Title of the work (2)" data-translate-alt="works:KEY:title" data-alt-index="2"></picture></figure>
+
+      <!-- YouTube video -->
+      <div class="work__media embed"><iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID" title="Video title" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+
+      <!-- Bandcamp player
+      <div class="work__aside embed-bandcamp"><iframe src="https://bandcamp.com/EmbeddedPlayer/album=ALBUM_ID/size=large/bgcol=ffffff/linkcol=111111/tracklist=false/transparent=true/" title="Album (Bandcamp)" loading="lazy" seamless></iframe></div>
+      -->
+
+      <p class="work__text" data-translate="works:KEY:text-2">Credits…</p>
+    </div>
+
+    <div class="wrap">
+    <nav class="pager" aria-label="More works" data-translate-aria="works-ui:more">
+      <a class="pager__previous" rel="prev" href="/content/works/PREVIOUS.html"><span class="label" data-translate="works-ui:previous">Previous</span><span class="pager__title" data-translate="works:PREVIOUS_KEY:title">Previous work</span></a>
+      <a class="pager__next" rel="next" href="/content/works/NEXT.html"><span class="label" data-translate="works-ui:next">Next</span><span class="pager__title" data-translate="works:NEXT_KEY:title">Next work</span></a>
+    </nav>
+    </div>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+</body>
+</html>

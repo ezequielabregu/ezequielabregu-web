@@ -1,0 +1,1451 @@
+{
+ "500k-1": {
+  "src": "img/portfolio/500k-1.jpg",
+  "w": 886,
+  "h": 564,
+  "alpha": false,
+  "webp": [
+   {
+    "w": 800,
+    "h": 509
+   },
+   {
+    "w": 886,
+    "h": 564
+   }
+  ],
+  "fallback": {
+   "file": "500k-1-800.jpg",
+   "w": 800,
+   "h": 509
+  }
+ },
+ "500k-2": {
+  "src": "img/portfolio/500k-2.jpg",
+  "w": 2048,
+  "h": 1357,
+  "alpha": false,
+  "webp": [
+   {
+    "w": 800,
+    "h": 530
+   },
+   {
+    "w": 1400,
+    "h": 927
+   },
+   {
+    "w": 2000,
+    "h": 1325
+   },
+   {
+    "w": 2048,
+    "h": 1357
+   }
+  ],
+  "fallback": {
+   "file": "500k-2-800.jpg",
+   "w": 800,
+   "h": 530
+  }
+ },
+ "500k-3": {
+  "src": "img/portfolio/500k-3.jpg",
+  "w": 1246,
+  "h": 2048,
+  "alpha": false,
+  "webp": [
+   {
+    "w": 800,
+    "h": 1315
+   },
+   {
+    "w": 1246,
+    "h": 2048
+   }
+  ],
+  "fallback": {
+   "file": "500k-3-800.jpg",
+   "w": 800,
+   "h": 1315
+  }
+ },
+ "500k-4": {
+  "src": "img/portfolio/500k-4.jpg",
+  "w": 1025,
+  "h": 679,
+  "alpha": false,
+  "webp": [
+   {
+    "w": 800,
+    "h": 530
+   },
+   {
+    "w": 1025,
+    "h": 679
+   }
+  ],
+  "fallback": {
+   "file": "500k-4-800.jpg",
+   "w": 800,
+   "h": 530
+  }
+ },
+ "abuelos-1": {
+  "src": "img/portfolio/abuelos-1.jpg",
+  "w": 1920,
+  "h": 1080,
+  "alpha": false,
+  "webp": [
+   {
+    "w": 800,
+    "h": 450
+   },
+   {
+    "w": 1400,
+    "h": 787
+   },
+   {
+    "w": 1920,
+    "h": 1080
+   }
+  ],
+  "fallback": {
+   "file": "abuelos-1-800.jpg",
+   "w": 800,
+   "h": 450
+  }
+ },
+ "abuelos-2": {
+  "src": "img/portfolio/abuelos-2.jpg",
+  "w": 1920,
+  "h": 1080,
+  "alpha": false,
+  "webp": [
+   {
+    "w": 800,
+    "h": 450
+   },
+   {
+    "w": 1400,
+    "h": 787
+   },
+   {
+    "w": 1920,
+    "h": 1080
+   }
+  ],
+  "fallback": {
+   "file": "abuelos-2-800.jpg",
+   "w": 800,
+   "h": 450
+  }
+ },
+ "abuelos-3": {
+  "src": "img/portfolio/abuelos-3.png",
+  "w": 1000,
+  "h": 655,
+  "alpha": true,
+  "webp": [
+   {
+    "w": 800,
+    "h": 524
+   },
+   {
+    "w": 1000,
+    "h": 655
+   }
+  ],
+  "fallback": {
+   "file": "abuelos-3-800.jpg",
+   "w": 800,
+   "h": 524
+  }
+ },
+ "ayeres-1": {
+  "src": "img/portfolio/ayeres-1.jpg",
+  "w": 4944,
+  "h": 3300,
+  "alpha": false,
+  "webp": [
+   {
+    "w": 800,
+    "h": 534
+   },
+   {
+    "w": 1400,
+    "h": 934
+   },
+   {
+    "w": 2000,
+    "h": 1335
+   },
+   {
+    "w": 2560,
+    "h": 1708
+   }
+  ],
+  "fallback": {
+   "file": "ayeres-1-800.jpg",
+   "w": 800,
+   "h": 534
+  }
+ },
+ "ayeres-2": {
+  "src": "img/portfolio/ayeres-2.jpg",
+  "w": 2168,
+  "h": 1300,
+  "alpha": false,
+  "webp": [
+   {
+    "w": 800,
+    "h": 479
+   },
+   {
+    "w": 1400,
+    "h": 839
+   },
+   {
+    "w": 2000,
+    "h": 1199
+   },
+   {
+    "w": 2168,
+    "h": 1300
+   }
+  ],
+  "fallback": {
+   "file": "ayeres-2-800.jpg",
+   "w": 800,
+   "h": 479
+  }
+ },
+ "ayeres-3": {
+  "src": "img/portfolio/ayeres-3.jpg",
+  "w": 3907,
+  "h": 5852,
+  "alpha": false,
+  "webp": [
+   {
+    "w": 800,
+    "h": 1198
+   },
+   {
+    "w": 1400,
+    "h": 2097
+   },
+   {
+    "w": 2000,
+    "h": 2995
+   },
+   {
+    "w": 2560,
+    "h": 3834
+   }
+  ],
+  "fallback": {
+   "file": "ayeres-3-800.jpg",
+   "w": 800,
+   "h": 1198
+  }
+ },
+ "ayeres-4": {
+  "src": "img/portfolio/ayeres-4.jpg",
+  "w": 4284,
+  "h": 5712,
+  "alpha": false,
+  "webp": [
+   {
+    "w": 800,
+    "h": 1066
+   },
+   {
+    "w": 1400,
+    "h": 1866
+   },
+   {
+    "w": 2000,
+    "h": 2666
+   },
+   {
+    "w": 2560,
+    "h": 3413
+   }
+  ],
+  "fallback": {
+   "file": "ayeres-4-800.jpg",
+   "w": 800,
+   "h": 1066
+  }
+ },
+ "ayeres-5": {
+  "src": "img/portfolio/ayeres-5.jpg",
+  "w": 768,
+  "h": 511,
+  "alpha": false,
+  "webp": [
+   {
+    "w": 768,
+    "h": 511
+   }
+  ],
+  "fallback": {
+   "file": "ayeres-5-768.jpg",
+   "w": 768,
+   "h": 511
+  }
+ },
+ "bacantes_1": {
+  "src": "img/portfolio/bacantes_1.jpg",
+  "w": 2500,
+  "h": 1667,
+  "alpha": false,
+  "webp": [
+   {
+    "w": 800,
+    "h": 533
+   },
+   {
+    "w": 1400,
+    "h": 933
+   },
+   {
+    "w": 2000,
+    "h": 1333
+   },
+   {
+    "w": 2500,
+    "h": 1667
+   }
+  ],
+  "fallback": {
+   "file": "bacantes_1-800.jpg",
+   "w": 800,
+   "h": 533
+  }
+ },
+ "bacantes_2": {
+  "src": "img/portfolio/bacantes_2.jpg",
+  "w": 2500,
+  "h": 1550,
+  "alpha": false,
+  "webp": [
+   {
+    "w": 800,
+    "h": 496
+   },
+   {
+    "w": 1400,
+    "h": 868
+   },
+   {
+    "w": 2000,
+    "h": 1240
+   },
+   {
+    "w": 2500,
+    "h": 1550
+   }
+  ],
+  "fallback": {
+   "file": "bacantes_2-800.jpg",
+   "w": 800,
+   "h": 496
+  }
+ },
+ "bacantes_3": {
+  "src": "img/portfolio/bacantes_3.jpg",
+  "w": 2500,
+  "h": 1667,
+  "alpha": false,
+  "webp": [
+   {
+    "w": 800,
+    "h": 533
+   },
+   {
+    "w": 1400,
+    "h": 933
+   },
+   {
+    "w": 2000,
+    "h": 1333
+   },
+   {
+    "w": 2500,
+    "h": 1667
+   }
+  ],
+  "fallback": {
+   "file": "bacantes_3-800.jpg",
+   "w": 800,
+   "h": 533
+  }
+ },
+ "bacantes_4": {
+  "src": "img/portfolio/bacantes_4.jpeg",
+  "w": 1280,
+  "h": 1280,
+  "alpha": false,
+  "webp": [
+   {
+    "w": 800,
+    "h": 800
+   },
+   {
+    "w": 1280,
+    "h": 1280
+   }
+  ],
+  "fallback": {
+   "file": "bacantes_4-800.jpg",
+   "w": 800,
+   "h": 800
+  }
+ },
+ "bucaro-1": {
+  "src": "img/portfolio/bucaro-1.png",
+  "w": 791,
+  "h": 593,
+  "alpha": true,
+  "webp": [
+   {
+    "w": 791,
+    "h": 593
+   }
+  ],
+  "fallback": {
+   "file": "bucaro-1-791.jpg",
+   "w": 791,
+   "h": 593
+  }
+ },
+ "cava-1": {
+  "src": "img/portfolio/cava-1.jpg",
+  "w": 1020,
+  "h": 1476,
+  "alpha": false,
+  "webp": [
+   {
+    "w": 800,
+    "h": 1157
+   },
+   {
+    "w": 1020,
+    "h": 1476
+   }
+  ],
+  "fallback": {
+   "file": "cava-1-800.jpg",
+   "w": 800,
+   "h": 1157
+  }
+ },
+ "cava-2": {
+  "src": "img/portfolio/cava-2.jpg",
+  "w": 2010,
+  "h": 906,
+  "alpha": false,
+  "webp": [
+   {
+    "w": 800,
+    "h": 360
+   },
+   {
+    "w": 1400,
+    "h": 631
+   },
+   {
+    "w": 2000,
+    "h": 901
+   },
+   {
+    "w": 2010,
+    "h": 906
+   }
+  ],
+  "fallback": {
+   "file": "cava-2-800.jpg",
+   "w": 800,
+   "h": 360
+  }
+ },
+ "crisalida-1": {
+  "src": "img/portfolio/crisalida-1.jpg",
+  "w": 2400,
+  "h": 1800,
+  "alpha": false,
+  "webp": [
+   {
+    "w": 800,
+    "h": 600
+   },
+   {
+    "w": 1400,
+    "h": 1050
+   },
+   {
+    "w": 2000,
+    "h": 1500
+   },
+   {
+    "w": 2400,
+    "h": 1800
+   }
+  ],
+  "fallback": {
+   "file": "crisalida-1-800.jpg",
+   "w": 800,
+   "h": 600
+  }
+ },
+ "crisalida-2": {
+  "src": "img/portfolio/crisalida-2.jpg",
+  "w": 793,
+  "h": 1024,
+  "alpha": false,
+  "webp": [
+   {
+    "w": 793,
+    "h": 1024
+   }
+  ],
+  "fallback": {
+   "file": "crisalida-2-793.jpg",
+   "w": 793,
+   "h": 1024
+  }
+ },
+ "crisalida-3": {
+  "src": "img/portfolio/crisalida-3.jpg",
+  "w": 1244,
+  "h": 651,
+  "alpha": false,
+  "webp": [
+   {
+    "w": 800,
+    "h": 418
+   },
+   {
+    "w": 1244,
+    "h": 651
+   }
+  ],
+  "fallback": {
+   "file": "crisalida-3-800.jpg",
+   "w": 800,
+   "h": 418
+  }
+ },
+ "eattolookinside-1": {
+  "src": "img/portfolio/eattolookinside-1.jpg",
+  "w": 1920,
+  "h": 1080,
+  "alpha": false,
+  "webp": [
+   {
+    "w": 800,
+    "h": 450
+   },
+   {
+    "w": 1400,
+    "h": 787
+   },
+   {
+    "w": 1920,
+    "h": 1080
+   }
+  ],
+  "fallback": {
+   "file": "eattolookinside-1-800.jpg",
+   "w": 800,
+   "h": 450
+  }
+ },
+ "eattolookinside-2": {
+  "src": "img/portfolio/eattolookinside-2.jpg",
+  "w": 1920,
+  "h": 1080,
+  "alpha": false,
+  "webp": [
+   {
+    "w": 800,
+    "h": 450
+   },
+   {
+    "w": 1400,
+    "h": 787
+   },
+   {
+    "w": 1920,
+    "h": 1080
+   }
+  ],
+  "fallback": {
+   "file": "eattolookinside-2-800.jpg",
+   "w": 800,
+   "h": 450
+  }
+ },
+ "imaginarios-1": {
+  "src": "img/portfolio/imaginarios-1.jpg",
+  "w": 1200,
+  "h": 963,
+  "alpha": false,
+  "webp": [
+   {
+    "w": 800,
+    "h": 642
+   },
+   {
+    "w": 1200,
+    "h": 963
+   }
+  ],
+  "fallback": {
+   "file": "imaginarios-1-800.jpg",
+   "w": 800,
+   "h": 642
+  }
+ },
+ "lejos-1": {
+  "src": "img/portfolio/lejos-1.jpg",
+  "w": 2400,
+  "h": 1599,
+  "alpha": false,
+  "webp": [
+   {
+    "w": 800,
+    "h": 533
+   },
+   {
+    "w": 1400,
+    "h": 932
+   },
+   {
+    "w": 2000,
+    "h": 1332
+   },
+   {
+    "w": 2400,
+    "h": 1599
+   }
+  ],
+  "fallback": {
+   "file": "lejos-1-800.jpg",
+   "w": 800,
+   "h": 533
+  }
+ },
+ "lejos-2": {
+  "src": "img/portfolio/lejos-2.png",
+  "w": 899,
+  "h": 528,
+  "alpha": true,
+  "webp": [
+   {
+    "w": 800,
+    "h": 470
+   },
+   {
+    "w": 899,
+    "h": 528
+   }
+  ],
+  "fallback": {
+   "file": "lejos-2-800.jpg",
+   "w": 800,
+   "h": 470
+  }
+ },
+ "mute-1": {
+  "src": "img/portfolio/mute-1.jpg",
+  "w": 960,
+  "h": 309,
+  "alpha": false,
+  "webp": [
+   {
+    "w": 800,
+    "h": 257
+   },
+   {
+    "w": 960,
+    "h": 309
+   }
+  ],
+  "fallback": {
+   "file": "mute-1-800.jpg",
+   "w": 800,
+   "h": 257
+  }
+ },
+ "mute-2": {
+  "src": "img/portfolio/mute-2.jpg",
+  "w": 721,
+  "h": 331,
+  "alpha": false,
+  "webp": [
+   {
+    "w": 721,
+    "h": 331
+   }
+  ],
+  "fallback": {
+   "file": "mute-2-721.jpg",
+   "w": 721,
+   "h": 331
+  }
+ },
+ "mute-3": {
+  "src": "img/portfolio/mute-3.jpg",
+  "w": 614,
+  "h": 900,
+  "alpha": false,
+  "webp": [
+   {
+    "w": 614,
+    "h": 900
+   }
+  ],
+  "fallback": {
+   "file": "mute-3-614.jpg",
+   "w": 614,
+   "h": 900
+  }
+ },
+ "oceanos-1": {
+  "src": "img/portfolio/oceanos-1.jpg",
+  "w": 1994,
+  "h": 818,
+  "alpha": false,
+  "webp": [
+   {
+    "w": 800,
+    "h": 328
+   },
+   {
+    "w": 1400,
+    "h": 574
+   },
+   {
+    "w": 1994,
+    "h": 818
+   }
+  ],
+  "fallback": {
+   "file": "oceanos-1-800.jpg",
+   "w": 800,
+   "h": 328
+  }
+ },
+ "oneline-1": {
+  "src": "img/portfolio/oneline-1.jpg",
+  "w": 1024,
+  "h": 576,
+  "alpha": false,
+  "webp": [
+   {
+    "w": 800,
+    "h": 450
+   },
+   {
+    "w": 1024,
+    "h": 576
+   }
+  ],
+  "fallback": {
+   "file": "oneline-1-800.jpg",
+   "w": 800,
+   "h": 450
+  }
+ },
+ "oneline-2": {
+  "src": "img/portfolio/oneline-2.jpg",
+  "w": 1024,
+  "h": 635,
+  "alpha": false,
+  "webp": [
+   {
+    "w": 800,
+    "h": 496
+   },
+   {
+    "w": 1024,
+    "h": 635
+   }
+  ],
+  "fallback": {
+   "file": "oneline-2-800.jpg",
+   "w": 800,
+   "h": 496
+  }
+ },
+ "oneline-3": {
+  "src": "img/portfolio/oneline-3.jpg",
+  "w": 2400,
+  "h": 1800,
+  "alpha": false,
+  "webp": [
+   {
+    "w": 800,
+    "h": 600
+   },
+   {
+    "w": 1400,
+    "h": 1050
+   },
+   {
+    "w": 2000,
+    "h": 1500
+   },
+   {
+    "w": 2400,
+    "h": 1800
+   }
+  ],
+  "fallback": {
+   "file": "oneline-3-800.jpg",
+   "w": 800,
+   "h": 600
+  }
+ },
+ "portrait-snapseed": {
+  "src": "img/portrait_snapseed.jpg",
+  "w": 2688,
+  "h": 1512,
+  "alpha": false,
+  "webp": [
+   {
+    "w": 800,
+    "h": 450
+   },
+   {
+    "w": 1400,
+    "h": 787
+   },
+   {
+    "w": 2000,
+    "h": 1125
+   },
+   {
+    "w": 2688,
+    "h": 1512
+   }
+  ],
+  "fallback": {
+   "file": "portrait-snapseed-800.jpg",
+   "w": 800,
+   "h": 450
+  }
+ },
+ "remeras-1": {
+  "src": "img/portfolio/remeras-1.jpeg",
+  "w": 1600,
+  "h": 1066,
+  "alpha": false,
+  "webp": [
+   {
+    "w": 800,
+    "h": 533
+   },
+   {
+    "w": 1400,
+    "h": 932
+   },
+   {
+    "w": 1600,
+    "h": 1066
+   }
+  ],
+  "fallback": {
+   "file": "remeras-1-800.jpg",
+   "w": 800,
+   "h": 533
+  }
+ },
+ "thumb-500k": {
+  "src": "img/gallery/500k.jpg",
+  "w": 886,
+  "h": 886,
+  "alpha": false,
+  "webp": [
+   {
+    "w": 400,
+    "h": 400
+   },
+   {
+    "w": 800,
+    "h": 800
+   },
+   {
+    "w": 886,
+    "h": 886
+   }
+  ],
+  "fallback": {
+   "file": "thumb-500k-800.jpg",
+   "w": 800,
+   "h": 800
+  },
+  "crop": "square"
+ },
+ "thumb-abuelos": {
+  "src": "img/gallery/abuelos.png",
+  "w": 665,
+  "h": 655,
+  "alpha": true,
+  "webp": [
+   {
+    "w": 400,
+    "h": 400
+   },
+   {
+    "w": 655,
+    "h": 655
+   }
+  ],
+  "fallback": {
+   "file": "thumb-abuelos-655.jpg",
+   "w": 655,
+   "h": 655
+  },
+  "crop": "square"
+ },
+ "thumb-bacantes_1": {
+  "src": "img/gallery/bacantes_1.jpg",
+  "w": 2500,
+  "h": 1667,
+  "alpha": false,
+  "webp": [
+   {
+    "w": 400,
+    "h": 400
+   },
+   {
+    "w": 800,
+    "h": 800
+   },
+   {
+    "w": 1200,
+    "h": 1200
+   }
+  ],
+  "fallback": {
+   "file": "thumb-bacantes_1-800.jpg",
+   "w": 800,
+   "h": 800
+  },
+  "crop": "square"
+ },
+ "thumb-bucaro": {
+  "src": "img/gallery/bucaro.jpg",
+  "w": 593,
+  "h": 593,
+  "alpha": false,
+  "webp": [
+   {
+    "w": 400,
+    "h": 400
+   },
+   {
+    "w": 593,
+    "h": 593
+   }
+  ],
+  "fallback": {
+   "file": "thumb-bucaro-593.jpg",
+   "w": 593,
+   "h": 593
+  },
+  "crop": "square"
+ },
+ "thumb-cava-1": {
+  "src": "img/gallery/cava-1.png",
+  "w": 593,
+  "h": 593,
+  "alpha": true,
+  "webp": [
+   {
+    "w": 400,
+    "h": 400
+   },
+   {
+    "w": 593,
+    "h": 593
+   }
+  ],
+  "fallback": {
+   "file": "thumb-cava-1-593.jpg",
+   "w": 593,
+   "h": 593
+  },
+  "crop": "square"
+ },
+ "thumb-cava-2": {
+  "src": "img/gallery/cava-2.jpg",
+  "w": 2010,
+  "h": 906,
+  "alpha": false,
+  "webp": [
+   {
+    "w": 400,
+    "h": 400
+   },
+   {
+    "w": 800,
+    "h": 800
+   },
+   {
+    "w": 906,
+    "h": 906
+   }
+  ],
+  "fallback": {
+   "file": "thumb-cava-2-800.jpg",
+   "w": 800,
+   "h": 800
+  },
+  "crop": "square"
+ },
+ "thumb-ccr_plano": {
+  "src": "img/gallery/ccr_plano.jpg",
+  "w": 2168,
+  "h": 1300,
+  "alpha": false,
+  "webp": [
+   {
+    "w": 400,
+    "h": 400
+   },
+   {
+    "w": 800,
+    "h": 800
+   },
+   {
+    "w": 1200,
+    "h": 1200
+   }
+  ],
+  "fallback": {
+   "file": "thumb-ccr_plano-800.jpg",
+   "w": 800,
+   "h": 800
+  },
+  "crop": "square"
+ },
+ "thumb-crisalida": {
+  "src": "img/gallery/crisalida.jpg",
+  "w": 605,
+  "h": 605,
+  "alpha": false,
+  "webp": [
+   {
+    "w": 400,
+    "h": 400
+   },
+   {
+    "w": 605,
+    "h": 605
+   }
+  ],
+  "fallback": {
+   "file": "thumb-crisalida-605.jpg",
+   "w": 605,
+   "h": 605
+  },
+  "crop": "square"
+ },
+ "thumb-eattolookinside": {
+  "src": "img/gallery/eattolookinside.jpg",
+  "w": 1060,
+  "h": 1060,
+  "alpha": false,
+  "webp": [
+   {
+    "w": 400,
+    "h": 400
+   },
+   {
+    "w": 800,
+    "h": 800
+   },
+   {
+    "w": 1060,
+    "h": 1060
+   }
+  ],
+  "fallback": {
+   "file": "thumb-eattolookinside-800.jpg",
+   "w": 800,
+   "h": 800
+  },
+  "crop": "square"
+ },
+ "thumb-imaginarios": {
+  "src": "img/gallery/imaginarios.jpg",
+  "w": 559,
+  "h": 559,
+  "alpha": false,
+  "webp": [
+   {
+    "w": 400,
+    "h": 400
+   },
+   {
+    "w": 559,
+    "h": 559
+   }
+  ],
+  "fallback": {
+   "file": "thumb-imaginarios-559.jpg",
+   "w": 559,
+   "h": 559
+  },
+  "crop": "square"
+ },
+ "thumb-lejos": {
+  "src": "img/gallery/lejos.jpg",
+  "w": 1370,
+  "h": 1370,
+  "alpha": false,
+  "webp": [
+   {
+    "w": 400,
+    "h": 400
+   },
+   {
+    "w": 800,
+    "h": 800
+   },
+   {
+    "w": 1200,
+    "h": 1200
+   }
+  ],
+  "fallback": {
+   "file": "thumb-lejos-800.jpg",
+   "w": 800,
+   "h": 800
+  },
+  "crop": "square"
+ },
+ "thumb-mute": {
+  "src": "img/gallery/mute.jpg",
+  "w": 1200,
+  "h": 1200,
+  "alpha": false,
+  "webp": [
+   {
+    "w": 400,
+    "h": 400
+   },
+   {
+    "w": 800,
+    "h": 800
+   },
+   {
+    "w": 1200,
+    "h": 1200
+   }
+  ],
+  "fallback": {
+   "file": "thumb-mute-800.jpg",
+   "w": 800,
+   "h": 800
+  },
+  "crop": "square"
+ },
+ "thumb-oceanos": {
+  "src": "img/gallery/oceanos.jpg",
+  "w": 429,
+  "h": 429,
+  "alpha": false,
+  "webp": [
+   {
+    "w": 400,
+    "h": 400
+   },
+   {
+    "w": 429,
+    "h": 429
+   }
+  ],
+  "fallback": {
+   "file": "thumb-oceanos-429.jpg",
+   "w": 429,
+   "h": 429
+  },
+  "crop": "square"
+ },
+ "thumb-oneline": {
+  "src": "img/gallery/oneline.jpg",
+  "w": 915,
+  "h": 915,
+  "alpha": false,
+  "webp": [
+   {
+    "w": 400,
+    "h": 400
+   },
+   {
+    "w": 800,
+    "h": 800
+   },
+   {
+    "w": 915,
+    "h": 915
+   }
+  ],
+  "fallback": {
+   "file": "thumb-oneline-800.jpg",
+   "w": 800,
+   "h": 800
+  },
+  "crop": "square"
+ },
+ "thumb-remeras-1": {
+  "src": "img/gallery/remeras-1.jpeg",
+  "w": 1600,
+  "h": 1066,
+  "alpha": false,
+  "webp": [
+   {
+    "w": 400,
+    "h": 400
+   },
+   {
+    "w": 800,
+    "h": 800
+   },
+   {
+    "w": 1066,
+    "h": 1066
+   }
+  ],
+  "fallback": {
+   "file": "thumb-remeras-1-800.jpg",
+   "w": 800,
+   "h": 800
+  },
+  "crop": "square"
+ },
+ "thumb-urbanbosque": {
+  "src": "img/gallery/urbanbosque.jpg",
+  "w": 1200,
+  "h": 1197,
+  "alpha": false,
+  "webp": [
+   {
+    "w": 400,
+    "h": 400
+   },
+   {
+    "w": 800,
+    "h": 800
+   },
+   {
+    "w": 1197,
+    "h": 1197
+   }
+  ],
+  "fallback": {
+   "file": "thumb-urbanbosque-800.jpg",
+   "w": 800,
+   "h": 800
+  },
+  "crop": "square"
+ },
+ "thumb-viajes": {
+  "src": "img/gallery/viajes.jpg",
+  "w": 1200,
+  "h": 1200,
+  "alpha": false,
+  "webp": [
+   {
+    "w": 400,
+    "h": 400
+   },
+   {
+    "w": 800,
+    "h": 800
+   },
+   {
+    "w": 1200,
+    "h": 1200
+   }
+  ],
+  "fallback": {
+   "file": "thumb-viajes-800.jpg",
+   "w": 800,
+   "h": 800
+  },
+  "crop": "square"
+ },
+ "urbanbosque-1": {
+  "src": "img/portfolio/urbanbosque-1.jpg",
+  "w": 2400,
+  "h": 1088,
+  "alpha": false,
+  "webp": [
+   {
+    "w": 800,
+    "h": 362
+   },
+   {
+    "w": 1400,
+    "h": 634
+   },
+   {
+    "w": 2000,
+    "h": 906
+   },
+   {
+    "w": 2400,
+    "h": 1088
+   }
+  ],
+  "fallback": {
+   "file": "urbanbosque-1-800.jpg",
+   "w": 800,
+   "h": 362
+  }
+ },
+ "urbanbosque-2": {
+  "src": "img/portfolio/urbanbosque-2.jpg",
+  "w": 1200,
+  "h": 800,
+  "alpha": false,
+  "webp": [
+   {
+    "w": 800,
+    "h": 533
+   },
+   {
+    "w": 1200,
+    "h": 800
+   }
+  ],
+  "fallback": {
+   "file": "urbanbosque-2-800.jpg",
+   "w": 800,
+   "h": 533
+  }
+ },
+ "urbanbosque-3": {
+  "src": "img/portfolio/urbanbosque-3.png",
+  "w": 1762,
+  "h": 1256,
+  "alpha": true,
+  "webp": [
+   {
+    "w": 800,
+    "h": 570
+   },
+   {
+    "w": 1400,
+    "h": 998
+   },
+   {
+    "w": 1762,
+    "h": 1256
+   }
+  ],
+  "fallback": {
+   "file": "urbanbosque-3-800.jpg",
+   "w": 800,
+   "h": 570
+  }
+ },
+ "viajes-1": {
+  "src": "img/portfolio/viajes-1.jpg",
+  "w": 851,
+  "h": 315,
+  "alpha": false,
+  "webp": [
+   {
+    "w": 800,
+    "h": 296
+   },
+   {
+    "w": 851,
+    "h": 315
+   }
+  ],
+  "fallback": {
+   "file": "viajes-1-800.jpg",
+   "w": 800,
+   "h": 296
+  }
+ },
+ "viajes-2": {
+  "src": "img/portfolio/viajes-2.jpg",
+  "w": 1200,
+  "h": 800,
+  "alpha": false,
+  "webp": [
+   {
+    "w": 800,
+    "h": 533
+   },
+   {
+    "w": 1200,
+    "h": 800
+   }
+  ],
+  "fallback": {
+   "file": "viajes-2-800.jpg",
+   "w": 800,
+   "h": 533
+  }
+ },
+ "viajes-3": {
+  "src": "img/portfolio/viajes-3.jpg",
+  "w": 2048,
+  "h": 1365,
+  "alpha": false,
+  "webp": [
+   {
+    "w": 800,
+    "h": 533
+   },
+   {
+    "w": 1400,
+    "h": 933
+   },
+   {
+    "w": 2000,
+    "h": 1333
+   },
+   {
+    "w": 2048,
+    "h": 1365
+   }
+  ],
+  "fallback": {
+   "file": "viajes-3-800.jpg",
+   "w": 800,
+   "h": 533
+  }
+ },
+ "viajes-4": {
+  "src": "img/portfolio/viajes-4.jpg",
+  "w": 886,
+  "h": 1300,
+  "alpha": false,
+  "webp": [
+   {
+    "w": 800,
+    "h": 1174
+   },
+   {
+    "w": 886,
+    "h": 1300
+   }
+  ],
+  "fallback": {
+   "file": "viajes-4-800.jpg",
+   "w": 800,
+   "h": 1174
+  }
+ }
+}

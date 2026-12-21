@@ -1,239 +1,99 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="" />
-    <meta name="author" content="" />
-    <title>Ezequiel Abregu</title>
-    <!-- Css -->
-    <link href="../css/bootstrap.css" rel="stylesheet" />
-    <link href="../css/style.css" rel="stylesheet" />
-    <link rel="icon" href="../img/favicon-dark.ico" type="image/x-icon">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-    <script src="https://unpkg.com/wavesurfer.js@7/dist/wavesurfer.min.js"></script>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-VSSEJGH9ES"></script>
-    <script src="/js/google-analitycs.js"></script>
-  </head>
-  <body>
-    <div class="col-md-12">
-      <nav class="navbar navbar-default color-fill fixed-top">
-        <div class="nav"></div>
-        <a class="navbar-brand" href="../index.html">
-          <!-- <img class="logo" src="img/logo.png" alt="logo"> -->
-          <h4>EZEQUIEL ABREGU</h4>
-          <div id="page-indicator" class="audio-color" data-translate="menu:audio">AUDIO</div> 
-        </a>
-        <div id="fixed-navbar">
-          <a class="nav-item" href="portfolio.html"><i class="bi bi-grid-3x3-gap works-color"></i><p class="nav-text works-color" data-translate="menu:works">works</p></a>
-          <a class="nav-item" href="about.html"><i class="bi bi-info-circle about-color"></i><p class="nav-text about-color" data-translate="menu:about" >about</p></a>
-          <a class="nav-item active" href="audio.html"><i class="bi bi-soundwave audio-color"></i><p class="nav-text audio-color" data-translate="menu:audio" >audio</p></a>               
-          <a class="nav-item" href="text.html" ><i class="bi bi-file-text text-color"></i><p class="nav-text text-color" data-translate="menu:text">text</p></a>               
-          <a class="nav-item" href="links.html" ><i class="bi bi-link-45deg links-color"></i><p class="nav-text links-color" data-translate="menu:links" >links</p></a>                   
-          <a class="nav-item" href="https://github.com/ezequielabregu?tab=repositories" target="_blank"><i class="bi bi-code-slash code-color"></i><p class="nav-text code-color" data-translate="menu:code">code</p></a>                                                               
- 
-          <a class="nav-item" href=""><p class="nav-text"></p></a> 
- 
-          <div class="dropdown">
-             <button class="btn btn-dark dropdown-toggle btn-sm" type="button" id="dropdownMenuButtonDesktop" data-bs-toggle="dropdown" aria-expanded="false" >
-                Language
-             </button>
-             <ul class="dropdown-menu dropdown-menu-dark" aria-labelledby="dropdownMenuButtonDesktop">
-                <li><a class="dropdown-item" href="#" data-lang="en">ENGLISH</a></li>
-                <li><a class="dropdown-item" href="#" data-lang="es">ESPAÑOL</a></li>
-                <li><a class="dropdown-item" href="#" data-lang="de">DEUTSCH</a></li>
-             </ul>
-          </div>          
-                         
-          </div>
-      </nav>
-      <!-- Collapsed navbar -->
-      <nav id="collapsed-navbar" class="navbar navbar-default fixed-top">
-        <!-- Rest of the navbar code -->
-        <div class="container"></div>
-        <div class="nav">
-          <button class="btn-nav">
-            <span class="icon-bar inverted top"></span>
-            <span class="icon-bar inverted middle"></span>
-            <span class="icon-bar inverted bottom"></span>
-          </button>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Audio · Ezequiel Abregú</title>
+  <meta name="description" content="Audio releases by Ezequiel Abregú: albums, sound installations and collaborations (500k, MUTE, Urban Bosque).">
+  <link rel="canonical" href="https://ezequielabregu.net/content/audio.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Audio · Ezequiel Abregú">
+  <meta property="og:description" content="Audio releases by Ezequiel Abregú: albums, sound installations and collaborations (500k, MUTE, Urban Bosque).">
+  <script>try{var l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('selectedLanguage');if(l==='es'||l==='de'){document.documentElement.lang=l;document.documentElement.classList.add('lang-pending')}}catch(e){}</script>
+  <link rel="preload" href="/fonts/manrope-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/site.css">
+  <link rel="icon" href="/img/favicon.ico">
+  <script src="/js/site.js" defer></script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-VSSEJGH9ES"></script>
+  <script src="/js/google-analitycs.js"></script>
+</head>
+<body data-section="audio">
+  <a class="skip-link" href="#main" data-translate="nav:skip">Skip to content</a>
+  <header id="site-header" class="site-header"><div class="site-header__inner wrap"><a class="site-name" href="/">Ezequiel Abregú</a></div></header>
+
+  <main id="main" class="page wrap">
+    <header class="page-header page-header--compact">
+      <h1 data-translate="nav:audio">Audio</h1>
+    </header>
+
+    <section class="row" id="cave-aquam">
+      <h2 class="row__label"><span data-translate="audio:cave-aquam:title">Cave Aquam</span></h2>
+      <div class="row__body">
+        <div class="player" data-src="/audio/cave_mastered.mp3" data-peaks="/audio/cave.json">
+          <button type="button" class="player__toggle" aria-label="Play" data-state="paused" disabled><svg class="player__icon-play" viewBox="0 0 16 16" width="20" height="20" aria-hidden="true" focusable="false"><path d="m11.596 8.697-6.363 3.692c-.54.313-1.233-.066-1.233-.697V4.308c0-.63.692-1.01 1.233-.696l6.363 3.692a.802.802 0 0 1 0 1.393"/></svg><svg class="player__icon-pause" viewBox="0 0 16 16" width="20" height="20" aria-hidden="true" focusable="false"><path d="M5.5 3.5A1.5 1.5 0 0 1 7 5v6a1.5 1.5 0 0 1-3 0V5a1.5 1.5 0 0 1 1.5-1.5m5 0A1.5 1.5 0 0 1 12 5v6a1.5 1.5 0 0 1-3 0V5a1.5 1.5 0 0 1 1.5-1.5"/></svg></button>
+          <div class="player__wave"></div>
+          <p class="player__time"><span class="player__current">0:00</span> / <span class="player__duration">0:00</span></p>
+          <noscript><audio controls preload="none" src="/audio/cave_mastered.mp3"></audio></noscript>
         </div>
-        <a class="navbar-brand" href="../index.html">
-          <!-- <img class="logo" src="img/logo.png" alt="logo"> -->
-        </a>
-        <div class="nav-content hideNav hidden">
-          <ul class="nav-list vcenter">
-             <li class="nav-item"><a class="item-anchor works-color" href="portfolio.html" data-translate="menu:works">works</a><i class="bi bi-grid-3x3-gap works-color"></i></li>
-             <li class="nav-item"><a class="item-anchor about-color" href="about.html" data-translate="menu:about">about</a><i class="bi bi-info-circle about-color"></i></li>
-             <li class="nav-item active"><a class="item-anchor audio-color" href="audio.html" data-translate="menu:audio">audio</a><i class="bi bi-soundwave audio-color"></i></li>
-             <li class="nav-item"><a class="item-anchor text-color" href="text.html" data-translate="menu:text">text </a><i class="bi bi-file-text text-color"></i></li>
-             <li class="nav-item"><a class="item-anchor links-color" href="links.html" data-translate="menu:links">links</a><i class="bi bi-link-45deg links-color"></i></li>
-             <li class="nav-item"><a class="item-anchor code-color" href="https://github.com/ezequielabregu?tab=repositories" target="_blank" data-translate="menu:code">code </a><i class="bi bi-code-slash code-color"></i></li>
-       
-             <a class="nav-item" href=""><p class="nav-text"></p></a> 
- 
-             <li class="nav-item">
-                <div class="dropdown">
-                   <button class="btn btn-dark dropdown-toggle btn-sm" type="button" id="dropdownMenuButtonMobile" data-bs-toggle="dropdown" aria-expanded="false" >
-                      Language
-                   </button>
-                   <ul class="dropdown-menu dropdown-menu-dark" aria-labelledby="dropdownMenuButtonMobile">
-                      <li><a class="dropdown-item" href="#" data-lang="en">ENGLISH</a></li>
-                      <li><a class="dropdown-item" href="#" data-lang="es">ESPAÑOL</a></li>
-                      <li><a class="dropdown-item" href="#" data-lang="de">DEUTSCH</a></li>
-                   </ul>
-                </div>
-             </li>                  
-       
-          </ul>
-       </div>
-      </nav>
-    </div>
-
-    <section id="audio">
-      <div class="container">
-<!--         <div class="row">
-          <div class="col-md-12">
-            <h1>Audio</h1>
-          </div>
-        </div> -->
-
-        <div class="row margin-top-45">
-          <div class="col-md-3">
-            <h2 class="audio-color" data-translate="audio:cave-aquam:title">Cave Aquam></h2>
-          </div>
-          <div class="col-md-9">
-              <div style="display: flex; align-items: center;">
-                <button id="playPauseButton" class="btn btn-outline-light" style="margin-right: 5px; border-radius: 50%; width: 40px; height: 40px; display: flex; justify-content: center; align-items: center; padding: 0; line-height: 0;">
-                    <i id="playPauseIcon" class="bi bi-play-fill" style="font-size: 25px;"></i>
-                </button>
-                <div style="position: relative; flex-grow: 1;">
-                    <div id="time">0:00</div>
-                    <div id="duration">0:00</div>
-                    <div id="waveform" data-json="../audio/cave.json" audiofile="../audio/cave_mastered.mp3" data-wavecolor="rgba(221,221,37, 1)">
-                    </div>
-                </div>
-            </div>
-              <br>
-              <br>
-              <p data-translate="audio:cave-aquam:text">Released January 1, 2014 </p>
-          </div>
-        </div>
-
-        <div class="row margin-top-45">
-          <div class="col-md-3">
-            <h2 class="audio-color" data-translate="audio:aproximacion:title">Aproximación / 500k</h2>
-          </div>
-          <div class="col-md-9">
-            <div style="display: flex; justify-content: center;">
-              <iframe style="border: 0; width: 350px; height: 470px;" src="https://bandcamp.com/EmbeddedPlayer/album=2284738395/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/transparent=true/" seamless><a href="https://chanchodiscos.bandcamp.com/album/aproximaci-n-dig-chd074">Aproximación (Dig. CHD074) by 500k (2019)</a></iframe>
-              </div>
-            <br>
-            <br>
-            <p data-translate="audio:aproximacion:text">500k Abregu / Chimenti</p>
-          </div>
-        </div>
-
-        <div class="row margin-top-45">
-            <div class="col-md-3">
-              <h2 class="audio-color" data-translate="audio:2nd-body:title">2nd Body / URBAN BOSQUE</h2>
-            </div>
-            <div class="col-md-9">
-              <div style="display: flex; justify-content: center;">
-                <iframe style="border: 0; width: 350px; height: 350px;" src="https://bandcamp.com/EmbeddedPlayer/album=3825272852/size=large/bgcol=ffffff/linkcol=0687f5/minimal=true/transparent=true/" seamless><a href="https://urbanbosque.bandcamp.com/album/2nd-body">2nd Body by URBAN BOSQUE</a></iframe>
-              </div>
-                <br>
-                <br>
-                <p data-translate="audio:2nd-body:text">2nd Body is available on all streaming platforms</p>
-            </div>
-          </div>
-
-          <div class="row margin-top-45">
-            <div class="col-md-3">
-              <h2 class="audio-color" data-translate="audio:mute:title">MUTE / MUTE</h2>
-            </div>
-            <div class="col-md-9">
-              <div style="display: flex; justify-content: center;">
-                <iframe style="border: 0; width: 350px; height: 350px;" src="https://bandcamp.com/EmbeddedPlayer/album=3670641168/size=large/bgcol=ffffff/linkcol=0687f5/minimal=true/transparent=true/" seamless><a href="https://mute-ar.bandcamp.com/album/mute">Mute by Mute</a></iframe>              <p>
-                </div>
-                  <br>
-                  <br>
-                  <p data-translate="audio:mute:title"> 
-                MUTE is available on all streaming platforms
-              </p>
-              <p>
-                Released in February 18, 2017 by Zenapolae Net Label 
-              </p>
-              <p>
-                Credits / Artistic Production Ezequiel Abregú & Martín Matus Lerner / Recorded at Urban Bosque Studio by Ezequiel Abregú and Martín Matus Lerner between January-March 2016 / Mixed by Marco Bailo at Templo Limón Studio / Mastered by Daniel Ovie at Ovie Mastering Studio / Cover by Mariana Rojas / High dynamic range audio / Thanks to: Vera Nois – Universidad Nacional de Quilmes – Escuela Universitaria de Artes.              </p>
-            </div>
-          </div>  
-
-          <div class="row margin-top-45">
-            <div class="col-md-3">
-              <h2 class="audio-color" data-translate="audio:500k:title">500k / 500k</h2>
-            </div>
-            <div class="col-md-9">
-              <div style="display: flex; justify-content: center;">
-                <iframe style="border: 0; width: 350px; height: 350px;" src="https://bandcamp.com/EmbeddedPlayer/album=3402610821/size=large/bgcol=ffffff/linkcol=0687f5/minimal=true/transparent=true/" seamless><a href="https://chanchodiscos.bandcamp.com/album/500k-500k-cd-dig-chd011">500k - 500k (CD/Dig - CHD011) by 500k (2016)</a></iframe>             
-                </div>
-                <br>
-                <br>
-                <p data-translate="audio:500k:text"> 
-                    500k is available on all streaming platforms
-              </p>   
-            </div>
-          </div>  
-
-
-          <div class="row margin-top-45">
-            <div class="col-md-3">
-              <h2 class="audio-color" data-translate="audio:imaginarios-de-barrio:title">IMAGINARIOS DE < BARRIO ></h2>
-            </div>
-            <div class="col-md-9">
-              <div style="display: flex; justify-content: center;">
-                <iframe style="border: 0; width: 350px; height: 350px;" src="https://bandcamp.com/EmbeddedPlayer/album=3964017157/size=large/bgcol=ffffff/linkcol=0687f5/minimal=true/transparent=true/" seamless><a href="https://mute-ar.bandcamp.com/album/imaginarios-de-barrio">Imaginarios de &lt;barrio&gt; by MUTE</a></iframe>
-              </div>
-                <br>
-                <br>
-                <p data-translate="audio:imaginarios-de-barrio:text">Released January 1, 2014 </p>
-            </div>
-          </div>
-
-          <div class="row margin-top-45">
-            <div class="col-md-3">
-              <h2 class="audio-color" data-translate="audio:bowl-of-secrets:title">Bowl of secrets></h2>
-            </div>
-            <div class="col-md-9">
-                <div style="display: flex; align-items: center;">
-                  <button id="playPauseButton" class="btn btn-outline-secondary" style="margin-right: 5px; border-radius: 50%; width: 40px; height: 40px; display: flex; justify-content: center; align-items: center; padding: 0; line-height: 0;">
-                      <i id="playPauseIcon" class="bi bi-play-fill" style="font-size: 25px;"></i>
-                  </button>
-                  <div style="position: relative; flex-grow: 1;">
-                      <div id="time">0:00</div>
-                      <div id="duration">0:00</div>
-                      <div id="waveform" data-json="../audio/bucaro.json" audiofile="../audio/bucaro_mastered.mp3">
-                      </div>
-                  </div>
-              </div>
-                <br>
-                <br>
-                <p data-translate="audio:bowl-of-secrets:text">Released January 1, 2014 </p>
-            </div>
-          </div>
-
+        <p class="release__text" data-translate="audio:cave-aquam:text">CAVE AQUAM (2023) is the result of a research process that focuses on issues related to quarries and sulfurous water in the territory of Tivoli Guidonia. A territory that contains a multitude of actors, territorial and environmental issues, ecosystemic, bureaucratic, legal, economic, and extractive issues.</p>
       </div>
     </section>
-    <!-- script -->
-    <!-- <script src="../js/bootstrap.min.js"></script> -->
-    <script src="../js/bootstrap.bundle.js"></script>
-    <script src="../js/modernizr.js"></script>
-    <script src="../js/script.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/marked@2.0.0/marked.min.js"></script> <!-- Markdown marked library-->
-  </body>
 
-  <div id="footer"></div>
+    <section class="row" id="aproximacion">
+      <h2 class="row__label"><span data-translate="audio:aproximacion:title">Aproximación / 500k</span></h2>
+      <div class="row__body">
+        <div class="embed-bandcamp"><iframe src="https://bandcamp.com/EmbeddedPlayer/album=2284738395/size=large/bgcol=ffffff/linkcol=111111/tracklist=false/transparent=true/" title="Aproximación by 500k (Bandcamp)" loading="lazy" seamless><a href="https://chanchodiscos.bandcamp.com/album/aproximaci-n-dig-chd074">Aproximación by 500k</a></iframe></div>
+        <p class="release__text" data-translate="audio:aproximacion:text">500k Abregu / Chimenti APROXIMACION is available on all streaming platforms. Released August 9, 2019 por Chancho Discos (AR) y LeRockPsicophonique (CL). Produced in all its stages by 500k / Cover photo ® Ximena Martínez / 500k, Buenos Aires, 2019</p>
+      </div>
+    </section>
 
+    <section class="row" id="2nd-body">
+      <h2 class="row__label"><span data-translate="audio:2nd-body:title">2nd Body / URBAN BOSQUE</span></h2>
+      <div class="row__body">
+        <div class="embed-bandcamp"><iframe src="https://bandcamp.com/EmbeddedPlayer/album=3825272852/size=large/bgcol=ffffff/linkcol=111111/tracklist=false/transparent=true/" title="2nd Body by URBAN BOSQUE (Bandcamp)" loading="lazy" seamless><a href="https://urbanbosque.bandcamp.com/album/2nd-body">2nd Body by URBAN BOSQUE</a></iframe></div>
+        <p class="release__text" data-translate="audio:2nd-body:text">2nd Body is available on all streaming platforms. Released in May, 2018 by Silent Flow Netlabel. <br> Credits / Artistic Production by Ezequiel Abregú &amp; Vera Nois / Ezequiel Abregú: Analog Synths, Guitar, Vocals, Percussion &amp; Flute / Vera Nois: Analog Synths, Vocals, Percussion &amp; Sitar / Recorded at Urban Bosque Studio by Ezequiel Abregú and Vera Nois in January 2016 / Mixed by Marco Bailo at Templo Limón Studio / Mastered by Daniel Ovie at Ovie Mastering Studio/ Cover design by Urban Bosque / High dynamic range audio.</p>
+      </div>
+    </section>
+
+    <section class="row" id="mute">
+      <h2 class="row__label"><span data-translate="audio:mute:title">MUTE / MUTE</span></h2>
+      <div class="row__body">
+        <div class="embed-bandcamp"><iframe src="https://bandcamp.com/EmbeddedPlayer/album=3670641168/size=large/bgcol=ffffff/linkcol=111111/tracklist=false/transparent=true/" title="Mute by MUTE (Bandcamp)" loading="lazy" seamless><a href="https://mute-ar.bandcamp.com/album/mute">Mute by MUTE</a></iframe></div>
+        <p class="release__text" data-translate="audio:mute:text">MUTE is available on all streaming platforms. Released in February 18, 2017 by Zenapolae Net Label. <br>Credits / Artistic Production Ezequiel Abregú &amp; Martín Matus Lerner / Recorded at Urban Bosque Studio by Ezequiel Abregú and Martín Matus Lerner between January-March 2016 / Mixed by Marco Bailo at Templo Limón Studio / Mastered by Daniel Ovie at Ovie Mastering Studio / Cover by Mariana Rojas / High dynamic range audio / Thanks to: Vera Nois – Universidad Nacional de Quilmes – Escuela Universitaria de Artes.</p>
+      </div>
+    </section>
+
+    <section class="row" id="500k">
+      <h2 class="row__label"><span data-translate="audio:500k:title">500K / 500K</span></h2>
+      <div class="row__body">
+        <div class="embed-bandcamp"><iframe src="https://bandcamp.com/EmbeddedPlayer/album=3402610821/size=large/bgcol=ffffff/linkcol=111111/tracklist=false/transparent=true/" title="500k by 500k (Bandcamp)" loading="lazy" seamless><a href="https://chanchodiscos.bandcamp.com/album/500k-500k-cd-dig-chd011">500k by 500k</a></iframe></div>
+        <p class="release__text" data-translate="audio:500k:text">500k is available on all streaming platforms. <br>Released October 5, 2016 by Chancho Discos. Credits / Artistic Production Abregú &amp; Chimenti / Recorded at Taller Paternópolis and Urban Bosque Studio by Ezequiel Abregu and Pablo Chimenti between January-March 2016 / Mixed by Marco Bailo at Templo Limón Studio / Mastered by Daniel Ovie at Ovie Mastering Studio / Cover ‘State of Time’ by Pablo Ziccarello / High dynamic range audio / Thanks to: Ximena Martínez y Vera Nois</p>
+      </div>
+    </section>
+
+    <section class="row" id="imaginarios-de-barrio">
+      <h2 class="row__label"><span data-translate="audio:imaginarios-de-barrio:title">Imaginarios de &lt; barrio ></span></h2>
+      <div class="row__body">
+        <div class="embed-bandcamp"><iframe src="https://bandcamp.com/EmbeddedPlayer/album=3964017157/size=large/bgcol=ffffff/linkcol=111111/tracklist=false/transparent=true/" title="Imaginarios de &lt;barrio&gt; by MUTE (Bandcamp)" loading="lazy" seamless><a href="https://mute-ar.bandcamp.com/album/imaginarios-de-barrio">Imaginarios de &lt;barrio&gt; by MUTE</a></iframe></div>
+        <p class="release__text" data-translate="audio:imaginarios-de-barrio:text">Released January 1, 2014. <br>Créditos / Sound design &amp; programing: Ezequiel Abregú &amp; Martín Matus Lerner / Interviews: Heliana Vera</p>
+      </div>
+    </section>
+
+    <section class="row" id="bowl-of-secrets">
+      <h2 class="row__label"><span data-translate="audio:bowl-of-secrets:title">Bowl of Secrets</span></h2>
+      <div class="row__body">
+        <div class="player" data-src="/audio/bucaro_mastered.mp3" data-peaks="/audio/bucaro.json">
+          <button type="button" class="player__toggle" aria-label="Play" data-state="paused" disabled><svg class="player__icon-play" viewBox="0 0 16 16" width="20" height="20" aria-hidden="true" focusable="false"><path d="m11.596 8.697-6.363 3.692c-.54.313-1.233-.066-1.233-.697V4.308c0-.63.692-1.01 1.233-.696l6.363 3.692a.802.802 0 0 1 0 1.393"/></svg><svg class="player__icon-pause" viewBox="0 0 16 16" width="20" height="20" aria-hidden="true" focusable="false"><path d="M5.5 3.5A1.5 1.5 0 0 1 7 5v6a1.5 1.5 0 0 1-3 0V5a1.5 1.5 0 0 1 1.5-1.5m5 0A1.5 1.5 0 0 1 12 5v6a1.5 1.5 0 0 1-3 0V5a1.5 1.5 0 0 1 1.5-1.5"/></svg></button>
+          <div class="player__wave"></div>
+          <p class="player__time"><span class="player__current">0:00</span> / <span class="player__duration">0:00</span></p>
+          <noscript><audio controls preload="none" src="/audio/bucaro_mastered.mp3"></audio></noscript>
+        </div>
+        <p class="release__text" data-translate="audio:bowl-of-secrets:text">Bowl of secrets is a generative sound installation created by Damián Anache, Ezequiel Abregu and Martín Matus, for the Nota al pie (Editorial Universidad Nacional de Quilme’s bookstore) opening, held on April 11, 2013.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+</body>
 </html>
