@@ -398,7 +398,7 @@
               normalize: true,
               height: 56,
               waveColor: '#c8c8c8',
-              progressColor: '#111',
+              progressColor: '#333',
               cursorWidth: 0,
               barWidth: 1,
               barGap: 1,

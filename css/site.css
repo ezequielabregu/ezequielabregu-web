@@ -20,8 +20,10 @@
 /* 2. Tokens -------------------------------------------------------------- */
 :root {
   --bg: #fff;
-  --fg: #111;
-  --muted: #5c5c5c;        /* 6.9:1 on white */
+  /* Three greys instead of pure black (contrast on white) */
+  --fg: #333;              /* 12.6:1  titles, name, menu, buttons, icons */
+  --text: #555;            /* 7.5:1   body text */
+  --muted: #757575;        /* 4.6:1   secondary text: years, authors, footer (AA minimum) */
   --line: #e6e6e6;
   --tint: #f5f5f5;         /* image placeholders */
 
@@ -65,7 +67,7 @@ body {
   display: flex;
   flex-direction: column;
   background: var(--bg);
-  color: var(--fg);
+  color: var(--text);
   font-family: var(--font);
   font-size: var(--step-0);
   line-height: 1.6;
@@ -90,6 +92,7 @@ button { cursor: pointer; }
 
 /* 4. Typography ---------------------------------------------------------- */
 h1, h2, h3, h4 {
+  color: var(--fg);
   font-weight: 500;
   line-height: 1.15;
   letter-spacing: -0.015em;
@@ -148,7 +151,7 @@ hr {
   margin: var(--s6) 0;
 }
 
-::selection { background: #111; color: #fff; }
+::selection { background: var(--fg); color: #fff; }
 
 /* Focus: always visible for keyboard users */
 :focus { outline: none; }
@@ -236,6 +239,7 @@ hr {
   z-index: 50;
   min-height: var(--header-h);   /* reserved before the component loads */
   background: var(--bg);
+  color: var(--fg);
   border-bottom: 1px solid var(--line);
 }
 
@@ -619,7 +623,7 @@ html.viewer-open { overflow: hidden; }
   text-decoration: none;
 }
 .pager a:hover .pager__title { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
-.pager__title { font-size: var(--step-1); font-weight: 500; line-height: 1.25; letter-spacing: -0.01em; }
+.pager__title { color: var(--fg); font-size: var(--step-1); font-weight: 500; line-height: 1.25; letter-spacing: -0.01em; }
 .pager__next { grid-column: 2; text-align: right; align-items: flex-end; }
 
 /* Cards grid */
@@ -639,6 +643,7 @@ html.viewer-open { overflow: hidden; }
 .card a:hover .card__media img { opacity: 0.88; transform: scale(1.015); }
 .card__title {
   margin-top: var(--s2);
+  color: var(--fg);
   font-weight: 500;
   line-height: 1.35;
 }
@@ -708,11 +713,11 @@ html.viewer-open { overflow: hidden; }
 /* Text: bibliography */
 .biblio { list-style: none; padding: 0; }
 .biblio__item + .biblio__item { margin-top: var(--s4); padding-top: var(--s4); border-top: 1px solid var(--line); }
-.biblio__title { font-weight: 500; line-height: 1.4; margin-block: var(--s1) 2px; }
+.biblio__title { color: var(--fg); font-weight: 500; line-height: 1.4; margin-block: var(--s1) 2px; }
 .biblio__authors strong { color: var(--fg); font-weight: 700; }
 .biblio__kind { font-size: var(--step--1); font-weight: 400; color: var(--muted); }
 .biblio__links { margin-top: var(--s1); }
-.featured__title { font-size: var(--step-2); font-weight: 500; line-height: 1.25; letter-spacing: -0.015em; }
+.featured__title { color: var(--fg); font-size: var(--step-2); font-weight: 500; line-height: 1.25; letter-spacing: -0.015em; }
 .featured__text ul { padding-left: 1.25em; margin-top: var(--s2); }
 .featured__text ul br, .featured__text br + br { display: none; }   /* line breaks inherited from the JSON text */
 
