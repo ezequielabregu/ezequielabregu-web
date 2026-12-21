@@ -7,14 +7,59 @@
     "links": "enlaces",
     "code": "código"
   },
+  "nav": {
+    "works": "Obras",
+    "audio": "Audio",
+    "text": "Texto",
+    "code": "Código",
+    "code-new-tab": "Código (se abre en una pestaña nueva)",
+    "info": "Info",
+    "links": "Links",
+    "menu": "Menú",
+    "close": "Cerrar",
+    "skip": "Saltar al contenido",
+    "main": "Navegación principal",
+    "language": "Idioma",
+    "social": "Redes sociales"
+  },
+  "player": {
+    "play": "Reproducir",
+    "pause": "Pausa"
+  },
+  "works-ui": {
+    "all": "Todo",
+    "filter": "Filtrar por categoría",
+    "count": "{n} obras",
+    "count-one": "1 obra",
+    "previous": "Anterior",
+    "next": "Siguiente",
+    "more": "Más obras",
+    "cat-sound": "Sonido",
+    "cat-music": "Música",
+    "cat-performance": "Performance",
+    "cat-digital": "Digital"
+  },
+  "home": {
+    "intro": "Artista sonoro, compositor e investigador de Buenos Aires, Argentina. Su trabajo se mueve entre la música, la performance, la instalación y la tecnología.",
+    "all-works": "Todas las obras",
+    "all-audio": "Todos los lanzamientos",
+    "all-texts": "Todas las publicaciones",
+    "album": "Álbum",
+    "code-text": "Herramientas de audio, arte sonoro y proyectos de investigación, todo en repositorios públicos.",
+    "bio": "Biografía",
+    "bio-text": "Música, investigación, docencia y creación.",
+    "contact": "Contacto y enlaces",
+    "contact-text": "Correo, redes sociales y donaciones."
+  },
   "about": {
+    "portrait-alt": "Retrato de Ezequiel Abregú",
     "short-bio": {
       "title": "Bio breve",
       "text": "(Buenos Aires, Argentina) Artista sonoro, compositor, multi-instrumentista e investigador. Sus obras incluyen grabaciones de sonido, instalaciones de audio, performance, escultura sonora, diseño sonoro y música de cámara, coreografía y teatro. Su interés artístico se centra en la interacción entre música, performance, arte sonoro, electrónica en vivo, percepción audiovisual, medios interactivos y tecnología aplicada al arte. Es Doctor en Ciencias Sociales y Humanas (CONICET-UNQ) y Licenciado en Composición con Medios Electroacústicos (UNQ). Actualmente, profundiza su formación en la Maestría en Ciencia de Datos e Inteligencia Artificial (Facultad de Ciencias Exactas y Naturales - UBA). Es profesor en la Universidad de Quilmes (área de Computación Aplicada a la Música), en la Universidad Nacional de las Artes (área de Artes Multimediales) y en la Universidad de Tres de Febrero (área de Artes Electrónicas)."
     },
     "programming": {
       "title": "Programación",
-      "text": "Apasionado por la programación y las aplicaciones digitales en audio, mi exploración del mundo de la programación comenzó hace dos décadas, abarcando lenguajes como C, C++, Python, Pure Data y más. Abogando por la filosofía de código abierto, me siento cómodo con Linux y alojo todos mis proyectos en repositorios de acceso público. También desarrollo hardware utilizando microcontroladores y computadoras de placa única. Recientemente, me interesan las aplicaciones web y herramientas en la nube, particularmente aquellas que integran IA y ML en audio. Motivado por contribuir y colaborar en el siempre cambiante panorama de la programación de audio, me impulsa una pasión por empujar límites y explorar soluciones innovadoras."
+      "text": "Apasionado por la programación y las aplicaciones digitales en audio, mi exploración del mundo de la programación comenzó hace dos décadas, abarcando lenguajes como C, C++, Python, Pure Data y más. Abogando por la filosofía de código abierto, me siento cómodo con Linux y alojo todos mis proyectos en repositorios de acceso público. También desarrollo hardware utilizando microcontroladores y computadoras de placa única. Actualmente curso la Maestría en Ciencia de Datos e Inteligencia Artificial (FCEyN-UBA), con foco en el aprendizaje automático aplicado al audio y la música, y desarrollo aplicaciones web y herramientas en la nube que integran IA en el trabajo con sonido. Motivado por contribuir y colaborar en el siempre cambiante panorama de la programación de audio, me impulsa una pasión por empujar límites y explorar soluciones innovadoras."
     },
     "music": {
       "title": "Música",
@@ -59,7 +104,7 @@
       "text": "500k está disponible en todas las plataformas de streaming. \nLanzado el 5 de octubre de 2016 por Chancho Discos. Créditos / Producción artística Abregú y Chimenti / Grabado en Taller Paternópolis y Urban Bosque Studio por Ezequiel Abregu y Pablo Chimenti entre enero y marzo de 2016 / Mezclado por Marco Bailo en Templo Limón Studio / Masterizado por Daniel Ovie en Ovie Mastering Studio / Portada ‘State of Time’ por Pablo Ziccarello / Audio de alto rango dinámico / Gracias a: Ximena Martínez y Vera Nois"
     },
     "imaginarios-de-barrio": {
-      "title": "Imaginarios de <barrio>",
+      "title": "Imaginarios de &lt;barrio&gt;",
       "text": "Lanzado el 1 de enero de 2014. \nCréditos / Diseño de sonido y programación: Ezequiel Abregú y Martín Matus Lerner / Entrevistas: Heliana Vera"
     },
     "bowl-of-secrets":{
@@ -68,6 +113,7 @@
     }
   },
   "text": {
+    "online": "Versión en línea",
     "research": {
       "title": "Investigación",
       "text": ""
@@ -117,6 +163,7 @@
     },
     "eat-to-look-inside": {
       "title": "Eat to Look Inside",
+      "visit": "Visitar Eat to Look Inside",
       "text-1": "Eat to look inside (2020) es la primera de una serie de acciones de performance audiovisual que exploran el sonido, las imágenes y el potencial simbólico del acto de comer. Esta obra propone el 'comer' como un acto lúdico para obtener información e inspeccionar objetos de manera transdisciplinar. Eat to Look Inside aborda una propuesta de comunicación no verbal y evolución libidinal, a través de la cual se expresa y organiza la relación con un objeto. Esta obra propone una distancia a través de un estímulo audiovisual único, cuya interacción ocurre solo a nivel perceptual a través de la observación. \nNota: después de acceder al enlace, haz clic / toca en la pantalla.",
       "text-2": " "
     },
@@ -151,6 +198,7 @@
     },
     "chrysalis": {
       "title": "Crisálida",
+      "poster": "Póster y aspectos técnicos (PDF)",
       "text-1": "Crisálida es una Escultura Sonora Interactiva que relaciona la sostenibilidad, el vínculo humano con su entorno y los procesos que genera a lo largo del tiempo. Los autores de la escultura son Carla Colombini (escultora), Ezequiel Abregú y Martín Matus (artistas sonoros).",
       "text-2": "Crisálida consiste en una escultura elaborada, en su mayor parte, utilizando una gran cantidad de residuos electrónicos. Desde un punto de vista simbólico, propone una posición crítica y reflexiva sobre el tratamiento de los residuos, alentando a los espectadores a reflexionar sobre los problemas ambientales y la sostenibilidad desde el arte. \n En este marco, la obra propone una proyección simbólica del problema existente entre los humanos y sus desechos tecnológicos, revelando así un espacio de correlación directa entre el entorno urbano contemporáneo y sus vertederos. \nEl consumo excesivo de dispositivos de alta tecnología, la evolución cultural dependiente de la tecnología, las estrategias de obsolescencia programada y la falta de controles y políticas sobre el tratamiento de los desechos tecnológicos generan un nuevo tabú en las sociedades urbanas: los vertederos tecnológicos. Debido al aumento exponencial de estos sitios, tenemos, como consecuencia, la expansión de sus límites, invadiendo progresivamente nuestro espacio urbano.",
       "text-3": "Crísalis pretende realizar, desde la perspectiva del arte, una mirada reflexiva sobre este problema, centrándose en tres temas principales: \n <ul><li><b>Arte y tecnología</b>, proponiendo una posible solución al problema reutilizando residuos tecnológicos como materiales para la realización de la escultura,</li><li><b>Reflexión crítica</b>, reafirmando los valores relacionados con la forma de relacionarse con la ciudad, el entorno natural y la tecnología, y </li><li> <b>Sostenibilidad</b>, postulándonos como parte de una generación que actúa para satisfacer sus necesidades de manera consciente y sostenible.</ul>"
@@ -169,6 +217,7 @@
     },
     "bowl-of-secrets": {
       "title": "Búcaro de Secretos",
+      "listen": "Escuchar Búcaro de Secretos (fragmento)",
       "text-1": "Búcaro de Secretos es una instalación sonora generativa creada por Damián Anache, Ezequiel Abregu y Martín Matus, para la apertura de <i>Nota al pie</i> (librería de la Editorial Universidad Nacional de Quilmes), celebrada el 11 de abril de 2013.",
       "text-2": "El enfoque de la composición se basa en la idea de la música generativa. Se diseñó un algoritmo en el entorno Pure Data (también conocido como PD) utilizando un sistema de reglas para crear una estructura o textura sonora donde los resultados son únicos cada vez. Búcaro de Secretos utiliza un arreglo de 8 altavoces con una distribución uniforme y circular como dispositivo de reproducción. La obra articula texturas propias de la música electroacústica y textos de Erik Satie, utilizando criterios estéticos propios del género ambiental. En esta línea estética, el discurso sonoro intenta satisfacer al oyente en dos niveles: ofrece un ambiente de comodidad auditiva y, al mismo tiempo, proporciona un tema de interés en una situación de escucha atenta de la música. Ambas condiciones funcionan simultáneamente sin condicionar una recepción u otra."
     },
@@ -179,7 +228,7 @@
     },
     "imaginarios-de-barrio": {
       "title": "Imaginarios de < Barrio >",
-      "text-1": "Imaginarios de < barrio > (< Vecindario > imaginarios) es una instalación sonora generativa realizada en el marco de la convocatoria Arte y Política 2013 de Paternal. Se presentó originalmente en sistema de audio envolvente de varios canales. Imaginarios de <Barrio> propone repensar el concepto de vecindario y la experiencia individual en el lugar de pertenencia. Cruzar elementos del imaginario colectivo con el personal crea una textura de símbolos, anécdotas, emoción y experiencia. El entorno sonoro se construye a partir de un registro fragmentario y arbitrario que no jerarquiza sonidos o intervenciones, palabras o momentos, sino que elabora vínculos sin prejuicios en una banda sonora densa.",
+      "text-1": "Imaginarios de < barrio > (< Vecindario > imaginarios) es una instalación sonora generativa realizada en el marco de la convocatoria Arte y Política 2013 de Paternal. Se presentó originalmente en sistema de audio envolvente de varios canales. Imaginarios de &lt;Barrio&gt; propone repensar el concepto de vecindario y la experiencia individual en el lugar de pertenencia. Cruzar elementos del imaginario colectivo con el personal crea una textura de símbolos, anécdotas, emoción y experiencia. El entorno sonoro se construye a partir de un registro fragmentario y arbitrario que no jerarquiza sonidos o intervenciones, palabras o momentos, sino que elabora vínculos sin prejuicios en una banda sonora densa.",
       "text-2": "Créditos:\n Diseño de sonido y programación: Ezequiel Abregú / Martín Matus Lerner (MUTE) Entrevistas: Heliana Vera. Instalación sonora generativa para sonido envolvente presentada en noviembre de 2013 en La Noche de los Museos - Proyecto Espacio Paternal (Bs As, Argentina)."
     }
       
