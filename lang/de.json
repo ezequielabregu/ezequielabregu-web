@@ -27,7 +27,17 @@
         "cat-sound": "Klang",
         "cat-music": "Musik",
         "cat-performance": "Performance",
-        "cat-digital": "Digital"
+        "cat-digital": "Digital",
+        "view-larger": "Größer anzeigen",
+        "viewer": "Bildbetrachter",
+        "close": "Schließen",
+        "previous-image": "Vorheriges Bild",
+        "next-image": "Nächstes Bild"
+    },
+    "notfound": {
+        "title": "Seite nicht gefunden",
+        "text": "Die gesuchte Seite existiert nicht oder wurde verschoben.",
+        "home": "Startseite"
     },
 
     "about": {

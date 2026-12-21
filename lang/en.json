@@ -27,7 +27,17 @@
     "cat-sound": "Sound",
     "cat-music": "Music",
     "cat-performance": "Performance",
-    "cat-digital": "Digital"
+    "cat-digital": "Digital",
+    "view-larger": "View larger",
+    "viewer": "Image viewer",
+    "close": "Close",
+    "previous-image": "Previous image",
+    "next-image": "Next image"
+  },
+  "notfound": {
+    "title": "Page not found",
+    "text": "The page you are looking for does not exist or has moved.",
+    "home": "Home"
   },
 
   "about":{

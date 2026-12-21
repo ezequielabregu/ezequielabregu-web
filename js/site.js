@@ -3,7 +3,8 @@
    - Redirects old portfolio.html#id links to the work's own page
    - Injects the shared header and footer (components/)
    - Translations: data-translate="group:key" and data-translate-aria
-   - Mobile menu, image fade-in, audio players (WaveSurfer, loaded on demand)
+   - Mobile menu, image fade-in, full-screen image viewer on work pages,
+     audio players (WaveSurfer, loaded on demand)
    Load with <script src="/js/site.js" defer></script>
    ========================================================================== */
 (function () {
@@ -228,6 +229,125 @@
   }
 
   /* ---------------------------------------------------------------------
+     Image viewer (work pages): each photo opens full screen in a <dialog>.
+     Arrows / swipe move between photos, Escape or a click outside closes.
+     --------------------------------------------------------------------- */
+  function setupViewer() {
+    var imgs = Array.prototype.slice.call(document.querySelectorAll('main.work figure picture > img'));
+    if (!imgs.length || typeof HTMLDialogElement !== 'function') return;
+
+    var dialog = document.createElement('dialog');
+    dialog.className = 'viewer';
+    dialog.setAttribute('aria-label', 'Image viewer');
+    dialog.dataset.translateAria = 'works-ui:viewer';
+    dialog.innerHTML =
+      '<button type="button" class="viewer__btn viewer__close" aria-label="Close" data-translate-aria="works-ui:close"><span class="icon icon--close" aria-hidden="true"></span></button>' +
+      '<p class="viewer__count" role="status"></p>' +
+      '<div class="viewer__stage"><img class="viewer__img" alt=""></div>' +
+      '<button type="button" class="viewer__btn viewer__prev" aria-label="Previous image" data-translate-aria="works-ui:previous-image"><span class="icon icon--arrow-left" aria-hidden="true"></span></button>' +
+      '<button type="button" class="viewer__btn viewer__next" aria-label="Next image" data-translate-aria="works-ui:next-image"><span class="icon icon--arrow-right" aria-hidden="true"></span></button>';
+    document.body.appendChild(dialog);
+
+    var stage = dialog.querySelector('.viewer__stage');
+    var big = dialog.querySelector('.viewer__img');
+    var count = dialog.querySelector('.viewer__count');
+    var triggers = [];
+    var index = 0;
+    if (imgs.length < 2) dialog.classList.add('viewer--single');
+
+    // Wrap each photo in a button, so it can be opened with the keyboard too
+    imgs.forEach(function (img, i) {
+      var picture = img.parentNode;
+      var btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'zoom';
+      btn.setAttribute('aria-haspopup', 'dialog');
+      picture.parentNode.insertBefore(btn, picture);
+      btn.appendChild(picture);
+      btn.insertAdjacentHTML('beforeend', '<span class="visually-hidden" data-translate="works-ui:view-larger">View larger</span>');
+      btn.addEventListener('click', function () { open(i); });
+      triggers.push(btn);
+    });
+
+    // The largest copies come from the WebP srcset; the browser picks the right one for the screen
+    function sources(img) {
+      var source = img.parentNode.querySelector('source');
+      var w = Number(img.getAttribute('width')), h = Number(img.getAttribute('height'));
+      var ratio = w && h ? w / h : 1.5;
+      return {
+        srcset: source ? source.getAttribute('srcset') : '',
+        sizes: 'min(100vw, ' + Math.round(ratio * 100) + 'vh)',
+        src: img.getAttribute('src')
+      };
+    }
+
+    function show(i) {
+      index = (i + imgs.length) % imgs.length;
+      var s = sources(imgs[index]);
+      big.classList.add('is-loading');
+      big.removeAttribute('srcset');
+      big.sizes = s.sizes;
+      if (s.srcset) big.srcset = s.srcset;
+      big.src = s.src;
+      big.alt = imgs[index].alt;
+      count.textContent = (index + 1) + ' / ' + imgs.length;
+    }
+
+    big.addEventListener('load', function () {
+      big.classList.remove('is-loading');
+      // Warm up the next photo
+      if (imgs.length > 1) {
+        var s = sources(imgs[(index + 1) % imgs.length]);
+        var pre = new Image();
+        pre.sizes = s.sizes;
+        if (s.srcset) pre.srcset = s.srcset;
+        pre.src = s.src;
+      }
+    });
+    big.addEventListener('error', function () { big.classList.remove('is-loading'); });
+
+    function open(i) {
+      show(i);
+      dialog.showModal();
+      root.classList.add('viewer-open');
+    }
+
+    dialog.addEventListener('close', function () {
+      root.classList.remove('viewer-open');
+      // Back to the photo that was on screen
+      triggers[index].focus();
+    });
+
+    dialog.querySelector('.viewer__close').addEventListener('click', function () { dialog.close(); });
+    dialog.querySelector('.viewer__prev').addEventListener('click', function () { show(index - 1); });
+    dialog.querySelector('.viewer__next').addEventListener('click', function () { show(index + 1); });
+
+    dialog.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowLeft') { e.preventDefault(); show(index - 1); }
+      else if (e.key === 'ArrowRight') { e.preventDefault(); show(index + 1); }
+    });
+
+    // A click on the empty area around the photo closes the viewer
+    dialog.addEventListener('click', function (e) {
+      if (e.target === stage || e.target === dialog) dialog.close();
+    });
+
+    // Swipe left / right on touch screens
+    var startX = null, startY = 0;
+    stage.addEventListener('pointerdown', function (e) {
+      if (e.pointerType === 'mouse') return;
+      startX = e.clientX; startY = e.clientY;
+    });
+    stage.addEventListener('pointerup', function (e) {
+      if (startX === null) return;
+      var dx = e.clientX - startX, dy = e.clientY - startY;
+      startX = null;
+      if (imgs.length > 1 && Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) show(index + (dx < 0 ? 1 : -1));
+    });
+    stage.addEventListener('pointercancel', function () { startX = null; });
+  }
+
+  /* ---------------------------------------------------------------------
      Audio players
      <div class="player" data-src="/audio/x.mp3" data-peaks="/audio/x.json">
        <button type="button" class="player__toggle" aria-label="Play">…</button>
@@ -326,6 +446,7 @@
   window.site = { t: t, applyTranslations: applyTranslations, setLang: setLang };
 
   setupImageFade();
+  try { setupViewer(); } catch (err) { console.warn('Image viewer failed', err); }
   initPlayers();
 
   var lang = storedLang();

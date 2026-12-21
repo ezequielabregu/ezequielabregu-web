@@ -21,11 +21,13 @@ Then open <http://localhost:8000>.
 | Path | Contents |
 | --- | --- |
 | `index.html` | Home page |
+| `404.html` | Not-found page (served by GitHub Pages for any missing URL) |
+| `sitemap.xml`, `robots.txt` | For search engines; add new pages to the sitemap |
 | `content/` | Info, Works, Audio, Text and Links pages |
 | `content/works/` | One page per work; `_plantilla.html` is the template for new ones |
 | `components/` | Shared header and footer, injected by `js/site.js` |
 | `css/site.css` | All styles |
-| `js/site.js` | Translations, language menu, mobile menu, audio players |
+| `js/site.js` | Translations, language menu, mobile menu, image viewer, audio players |
 | `lang/{en,es,de}.json` | Translations (`data-translate="group:key"`) |
 | `img/` | Original images (never modified) |
 | `img/opt/` | Optimized copies served on the site, plus `manifest.json` |
@@ -63,6 +65,7 @@ Add `--split-channels` to get one waveform per channel.
 2. Put the originals in `img/portfolio/` and generate the copies with `tools/optimize-images.py --add`.
 3. Add the texts to the three files in `lang/`.
 4. Add a card at the top of `content/portfolio.html` and update the previous/next links of the neighbouring works.
+5. Add the page's URL to `sitemap.xml`.
 
 ## To do
 

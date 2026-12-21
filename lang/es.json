@@ -25,7 +25,17 @@
     "cat-sound": "Sonido",
     "cat-music": "Música",
     "cat-performance": "Performance",
-    "cat-digital": "Digital"
+    "cat-digital": "Digital",
+    "view-larger": "Ver en grande",
+    "viewer": "Visor de imágenes",
+    "close": "Cerrar",
+    "previous-image": "Imagen anterior",
+    "next-image": "Imagen siguiente"
+  },
+  "notfound": {
+    "title": "Página no encontrada",
+    "text": "La página que buscas no existe o cambió de dirección.",
+    "home": "Inicio"
   },
   "about": {
     "portrait-alt": "Retrato de Ezequiel Abregú",
