@@ -890,24 +890,28 @@
   "crop": "square"
  },
  "thumb-abuelos": {
-  "src": "img/gallery/abuelos.png",
-  "w": 665,
-  "h": 655,
-  "alpha": true,
+  "src": "img/portfolio/abuelos-1.jpg",
+  "w": 1920,
+  "h": 1080,
+  "alpha": false,
   "webp": [
    {
     "w": 400,
     "h": 400
    },
    {
-    "w": 655,
-    "h": 655
+    "w": 800,
+    "h": 800
+   },
+   {
+    "w": 1080,
+    "h": 1080
    }
   ],
   "fallback": {
-   "file": "thumb-abuelos-655.jpg",
-   "w": 655,
-   "h": 655
+   "file": "thumb-abuelos-800.jpg",
+   "w": 800,
+   "h": 800
   },
   "crop": "square"
  },
@@ -1034,9 +1038,9 @@
   "crop": "square"
  },
  "thumb-crisalida": {
-  "src": "img/gallery/crisalida.jpg",
-  "w": 605,
-  "h": 605,
+  "src": "img/portfolio/crisalida-1.jpg",
+  "w": 2400,
+  "h": 1800,
   "alpha": false,
   "webp": [
    {
@@ -1044,14 +1048,18 @@
     "h": 400
    },
    {
-    "w": 605,
-    "h": 605
+    "w": 800,
+    "h": 800
+   },
+   {
+    "w": 1200,
+    "h": 1200
    }
   ],
   "fallback": {
-   "file": "thumb-crisalida-605.jpg",
-   "w": 605,
-   "h": 605
+   "file": "thumb-crisalida-800.jpg",
+   "w": 800,
+   "h": 800
   },
   "crop": "square"
  },
@@ -1082,9 +1090,9 @@
   "crop": "square"
  },
  "thumb-imaginarios": {
-  "src": "img/gallery/imaginarios.jpg",
-  "w": 559,
-  "h": 559,
+  "src": "img/portfolio/imaginarios-1.jpg",
+  "w": 1200,
+  "h": 963,
   "alpha": false,
   "webp": [
    {
@@ -1092,14 +1100,18 @@
     "h": 400
    },
    {
-    "w": 559,
-    "h": 559
+    "w": 800,
+    "h": 800
+   },
+   {
+    "w": 963,
+    "h": 963
    }
   ],
   "fallback": {
-   "file": "thumb-imaginarios-559.jpg",
-   "w": 559,
-   "h": 559
+   "file": "thumb-imaginarios-800.jpg",
+   "w": 800,
+   "h": 800
   },
   "crop": "square"
  },
@@ -1156,9 +1168,9 @@
   "crop": "square"
  },
  "thumb-oceanos": {
-  "src": "img/gallery/oceanos.jpg",
-  "w": 429,
-  "h": 429,
+  "src": "img/portfolio/oceanos-1.jpg",
+  "w": 1994,
+  "h": 818,
   "alpha": false,
   "webp": [
    {
@@ -1166,14 +1178,18 @@
     "h": 400
    },
    {
-    "w": 429,
-    "h": 429
+    "w": 800,
+    "h": 800
+   },
+   {
+    "w": 818,
+    "h": 818
    }
   ],
   "fallback": {
-   "file": "thumb-oceanos-429.jpg",
-   "w": 429,
-   "h": 429
+   "file": "thumb-oceanos-800.jpg",
+   "w": 800,
+   "h": 800
   },
   "crop": "square"
  },
