@@ -1,12 +1,4 @@
 {
-  "menu":{
-    "works": "works",
-    "about": "about",
-    "audio": "audio",
-    "text": "text",
-    "links": "links",
-    "code": "code"
-  },
 
   "nav":{
     "works": "Works",
@@ -14,6 +6,7 @@
     "text": "Text",
     "code": "Code",
     "code-new-tab": "Code (opens in a new tab)",
+    "new-tab": "Opens in a new tab",
     "info": "Info",
     "links": "Links",
     "menu": "Menu",
@@ -29,10 +22,6 @@
     "pause": "Pause"
   },
   "works-ui":{
-    "all": "All",
-    "filter": "Filter by category",
-    "count": "{n} works",
-    "count-one": "1 work",
     "previous": "Previous",
     "next": "Next",
     "more": "More works",
@@ -40,18 +29,6 @@
     "cat-music": "Music",
     "cat-performance": "Performance",
     "cat-digital": "Digital"
-  },
-  "home":{
-    "intro": "Sound artist, composer and researcher from Buenos Aires, Argentina. His work moves between music, performance, installation and technology.",
-    "all-works": "All works",
-    "all-audio": "All releases",
-    "all-texts": "All publications",
-    "album": "Album",
-    "code-text": "Audio tools, sound art and research projects, all in public repositories.",
-    "bio": "Biography",
-    "bio-text": "Music, research, teaching and creation.",
-    "contact": "Contact and links",
-    "contact-text": "Email, social networks and donations."
   },
 
   "about":{

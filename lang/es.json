@@ -1,18 +1,11 @@
 {
-  "menu": {
-    "works": "obras",
-    "about": "info",
-    "audio": "audio",
-    "text": "texto",
-    "links": "enlaces",
-    "code": "código"
-  },
   "nav": {
     "works": "Obras",
     "audio": "Audio",
     "text": "Texto",
     "code": "Código",
     "code-new-tab": "Código (se abre en una pestaña nueva)",
+    "new-tab": "Se abre en una pestaña nueva",
     "info": "Info",
     "links": "Links",
     "menu": "Menú",
@@ -27,10 +20,6 @@
     "pause": "Pausa"
   },
   "works-ui": {
-    "all": "Todo",
-    "filter": "Filtrar por categoría",
-    "count": "{n} obras",
-    "count-one": "1 obra",
     "previous": "Anterior",
     "next": "Siguiente",
     "more": "Más obras",
@@ -38,18 +27,6 @@
     "cat-music": "Música",
     "cat-performance": "Performance",
     "cat-digital": "Digital"
-  },
-  "home": {
-    "intro": "Artista sonoro, compositor e investigador de Buenos Aires, Argentina. Su trabajo se mueve entre la música, la performance, la instalación y la tecnología.",
-    "all-works": "Todas las obras",
-    "all-audio": "Todos los lanzamientos",
-    "all-texts": "Todas las publicaciones",
-    "album": "Álbum",
-    "code-text": "Herramientas de audio, arte sonoro y proyectos de investigación, todo en repositorios públicos.",
-    "bio": "Biografía",
-    "bio-text": "Música, investigación, docencia y creación.",
-    "contact": "Contacto y enlaces",
-    "contact-text": "Correo, redes sociales y donaciones."
   },
   "about": {
     "portrait-alt": "Retrato de Ezequiel Abregú",
